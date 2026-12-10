@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100;
+  }
+}
+
+.calm-gradient {
+  background: radial-gradient(circle at top right, rgba(139, 116, 241, 0.14), transparent 40%),
+    radial-gradient(circle at top left, rgba(36, 175, 166, 0.14), transparent 45%),
+    linear-gradient(180deg, #f8fbff 0%, #ffffff 100%);
+}
+
+.dark .calm-gradient {
+  background: radial-gradient(circle at top right, rgba(139, 116, 241, 0.18), transparent 40%),
+    radial-gradient(circle at top left, rgba(36, 175, 166, 0.16), transparent 45%),
+    linear-gradient(180deg, #060b16 0%, #0b1220 100%);
+}
